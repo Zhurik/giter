@@ -1,4 +1,4 @@
-FROM lukemathwalker/cargo-chef:latest-rust-1@sha256:885f118718e924b191b9e413a1607351f9d15d94f37ac06e8c26bf8c27708ad6 AS chef
+FROM lukemathwalker/cargo-chef:latest-rust-1@sha256:761e474e76551473eaee73408dae2b3c93752c9451a2b7ed654b15d3418f1b05 AS chef
 WORKDIR /giter
 
 FROM chef AS planner
